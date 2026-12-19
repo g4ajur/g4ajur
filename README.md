@@ -10,6 +10,10 @@ Freelance product developer in the UAE, working under the brand [aju.ae](https:/
 - Android: [Google Play](https://play.google.com/store/apps/details?id=ae.aju.bingo)
 - Web: [bingo.aju.ae](https://bingo.aju.ae)
 
+**Glow Goo**: a relaxing color-mixing game where you squish, slice and mix glowing blobs of goo to discover new shades.
+
+- iPhone and iPad: [App Store](https://apps.apple.com/ae/app/glow-goo/id6841823088)
+
 ## Open source
 
 | Project | What it does |
