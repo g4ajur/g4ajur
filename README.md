@@ -1,6 +1,6 @@
 # Hi, I'm Ajur 👋
 
-Freelance product developer in the UAE, working under the brand **aju.ae**. I design and build web and mobile apps, from the first prototype to the App Store.
+Freelance product developer in the UAE, working under the brand [aju.ae](https://aju.ae). I design and build web and mobile apps, from the first prototype to the App Store.
 
 ## Apps I've shipped
 
